@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+summon-desk.json
+.env
+.env.*
+!.env.example

@@ -1,0 +1,26 @@
+{
+  "author": "Harsh Mishra",
+  "description": "SummonDesk \u2014 original desktop AI assistant popover with bring-your-own API key, local history, EN/HI/MR",
+  "devDependencies": {
+    "electron": "^33.2.0"
+  },
+  "keywords": [
+    "ai-assistant",
+    "desktop",
+    "electron",
+    "popover",
+    "byok",
+    "hindi",
+    "marathi",
+    "privacy"
+  ],
+  "license": "MIT",
+  "main": "src/main.js",
+  "name": "summon-desk",
+  "scripts": {
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/renderer/app.js && npm test",
+    "start": "electron .",
+    "test": "node --test test/*.test.js"
+  },
+  "version": "0.1.0"
+}

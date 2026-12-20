@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>SummonDesk — demo preview</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="panel" aria-label="SummonDesk assistant">
+  <header>
+    <div class="brand"><span class="orb" aria-hidden="true"></span><strong>SummonDesk</strong></div>
+    <nav>
+      <button id="newChat" type="button">＋</button>
+      <button id="toggleHistory" type="button">◷</button>
+      <button id="toggleSettings" type="button">⚙</button>
+      <button id="hide" type="button">×</button>
+    </nav>
+  </header>
+  <p id="notice" class="notice" hidden></p>
+  <section id="historyPane" hidden>
+    <input id="historySearch" type="search" autocomplete="off">
+    <ul id="historyList"></ul>
+  </section>
+  <section id="settingsPane" hidden>
+    <label><span data-i18n="endpoint"></span><input id="endpoint" type="url" spellcheck="false"></label>
+    <label><span data-i18n="model"></span><input id="model" type="text" spellcheck="false"></label>
+    <label><span data-i18n="apiKey"></span><input id="apiKey" type="password" autocomplete="off" placeholder="••••"></label>
+    <label><span data-i18n="language"></span>
+      <select id="language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select></label>
+    <label><span data-i18n="theme"></span>
+      <select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+    <label><span data-i18n="shortcut"></span><input id="shortcut" type="text" spellcheck="false"></label>
+    <div class="row"><button id="saveSettings" type="button" class="primary"></button>
+    <button id="clearKey" type="button"></button></div>
+    <p id="settingsStatus" role="status"></p>
+  </section>
+  <section id="messages" aria-live="polite"></section>
+  <div id="templates" aria-label="Quick actions"></div>
+  <form id="composer">
+    <textarea id="input" rows="2"></textarea>
+    <button id="send" type="submit" class="primary"></button>
+  </form>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
