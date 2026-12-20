@@ -8,7 +8,7 @@
 
 ![SummonDesk demo](assets/demo.svg)
 
-> Status: v0.1.0 MVP, not yet published to GitHub. Windows/macOS/Linux via Electron; needs a real desktop test before release claims.
+> Status: v0.1.0 MVP, published 20 Dec 2026. Windows/macOS/Linux via Electron; needs a real desktop test before release claims.
 
 ## Why
 
